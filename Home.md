@@ -20,5 +20,5 @@ Other features of the prgram include processing user keyboard input to
 * To speed up or down navigation with virtual camera
 
 I hope this will give you a hint of how you shall start developing your programs. If you have any questions please do not hesitate to ask in the discussion forum I have created in Google Groups. You can join the group by sending requests to the Group email computergraphicsmicrolink@googlegroups.com.
-Best of Luck with your Projects,
+Best of Luck,
 Your instructor
