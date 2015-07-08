@@ -19,7 +19,18 @@ Other features of the prgram include processing user keyboard input to
 * To open and close a door
 * To speed up or down navigation with virtual camera
 
-I hope this will give you a hint of how you shall start developing your programs. If you have any questions please do not hesitate to ask.
+I hope this will give you a hint of how you shall start developing your programs. If you have any questions please do not hesitate to ask in the discussion forum I have created in Google Groups. You can join the group by sending requests to the Group <iframe id="forum_embed"
+  src="javascript:void(0)"
+  scrolling="no"
+  frameborder="0"
+  width="900"
+  height="700">
+</iframe>
+<script type="text/javascript">
+  document.getElementById('forum_embed').src =
+     'https://groups.google.com/forum/embed/?place=forum/computergraphicsmicrolink'
+     + '&showsearch=true&showpopout=true&showtabs=false'
+     + '&parenturl=' + encodeURIComponent(window.location.href);
+</script>
 Best of Luck with your Projects,
 Your instructor
-
