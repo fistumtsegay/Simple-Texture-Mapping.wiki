@@ -1,4 +1,4 @@
-# **> Do you see error messages such as "VirtualCamera.h file does not exist"?**
+# **Do you see error messages such as "VirtualCamera.h file does not exist"?**
 *** What does such an error mean?**
 Dev-Cpp is telling you it cannot find the user defined header files VirtualCamera.h, illuminatioModel.h and texture.h. Dev-Cpp is not searching at the right directory. The directory where Dev-Cpp will be looking for those files is set in the project options.
 *** How can you fix the error?**
